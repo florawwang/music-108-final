@@ -1,0 +1,53 @@
+experiment,condition,comparison,diff_bits,ci_low,ci_high,p_bootstrap,wilcoxon_p,stems_favouring_model,n_stems
+exp1,AC,ngram-kn-0 minus ngram-kn-1,-0.533,-0.751,-0.31,0.0001,5.44e-05,11,45
+exp1,AC,ngram-kn-1 minus ngram-kn-1,0.0,0.0,0.0,2.0,1.00e+00,0,45
+exp1,AC,ngram-kn-2 minus ngram-kn-1,-0.138,-0.242,-0.036,0.0096,1.62e-02,18,45
+exp1,AC,ngram-kn-3 minus ngram-kn-1,-0.204,-0.407,-0.004,0.0448,3.80e-02,16,45
+exp1,AC,ngram-kn-4 minus ngram-kn-1,-0.596,-0.939,-0.274,0.0002,1.13e-03,13,45
+exp1,AC,ngram-kn-5 minus ngram-kn-1,-0.647,-0.978,-0.331,0.0004,1.82e-04,12,45
+exp1,AC,neural-reg-w1 minus ngram-kn-1,-0.022,-0.046,0.001,0.0638,3.91e-03,11,45
+exp1,AC,neural-reg-w2 minus ngram-kn-1,-0.059,-0.144,0.029,0.1836,9.06e-02,17,45
+exp1,AC,neural-reg-w3 minus ngram-kn-1,-0.019,-0.119,0.078,0.6962,5.24e-01,20,45
+exp1,AC,neural-reg-w4 minus ngram-kn-1,-0.02,-0.121,0.077,0.6826,7.37e-01,24,45
+exp1,AC,neural-reg-w6 minus ngram-kn-1,-0.105,-0.239,0.021,0.1076,2.62e-01,19,45
+exp1,AC,neural-reg-w8 minus ngram-kn-1,-0.114,-0.255,0.019,0.0968,2.12e-01,20,45
+exp1,AC,idyom hp unlinked (authors) minus ngram-kn-1,-0.184,-0.367,-0.0,0.0498,3.59e-02,16,45
+exp1,NC,ngram-kn-0 minus ngram-kn-1,-0.496,-0.778,-0.218,0.0006,9.86e-04,14,45
+exp1,NC,ngram-kn-1 minus ngram-kn-1,0.0,0.0,0.0,2.0,1.00e+00,0,45
+exp1,NC,ngram-kn-2 minus ngram-kn-1,-0.185,-0.305,-0.068,0.0014,1.74e-03,11,45
+exp1,NC,ngram-kn-3 minus ngram-kn-1,-0.389,-0.59,-0.201,0.0001,4.31e-05,10,45
+exp1,NC,ngram-kn-4 minus ngram-kn-1,-0.509,-0.785,-0.262,0.0001,4.70e-04,15,45
+exp1,NC,ngram-kn-5 minus ngram-kn-1,-0.622,-0.939,-0.344,0.0001,1.39e-04,12,45
+exp1,NC,neural-reg-w1 minus ngram-kn-1,-0.003,-0.016,0.011,0.6284,2.12e-01,18,45
+exp1,NC,neural-reg-w2 minus ngram-kn-1,-0.033,-0.123,0.056,0.4542,3.52e-01,21,45
+exp1,NC,neural-reg-w3 minus ngram-kn-1,-0.062,-0.149,0.026,0.1674,1.50e-01,19,45
+exp1,NC,neural-reg-w4 minus ngram-kn-1,-0.135,-0.215,-0.05,0.0014,7.17e-04,10,45
+exp1,NC,neural-reg-w6 minus ngram-kn-1,-0.229,-0.339,-0.121,0.0001,5.76e-05,10,45
+exp1,NC,neural-reg-w8 minus ngram-kn-1,-0.288,-0.413,-0.166,0.0001,3.02e-05,11,45
+exp1,NC,idyom hp unlinked (authors) minus ngram-kn-1,0.725,0.228,1.444,0.0001,4.06e-04,32,45
+exp2,AC,ngram-kn-0 minus ngram-kn-1,-0.379,-0.564,-0.166,0.0016,1.01e-04,9,45
+exp2,AC,ngram-kn-1 minus ngram-kn-1,0.0,0.0,0.0,2.0,1.00e+00,0,45
+exp2,AC,ngram-kn-2 minus ngram-kn-1,-0.093,-0.193,0.009,0.074,7.62e-02,18,45
+exp2,AC,ngram-kn-3 minus ngram-kn-1,-0.084,-0.292,0.141,0.4484,1.43e-01,21,45
+exp2,AC,ngram-kn-4 minus ngram-kn-1,-0.539,-0.897,-0.185,0.003,2.85e-03,13,45
+exp2,AC,ngram-kn-5 minus ngram-kn-1,-0.57,-0.907,-0.226,0.0008,1.91e-04,11,45
+exp2,AC,neural-reg-w1 minus ngram-kn-1,-0.01,-0.021,0.002,0.0972,5.30e-02,16,45
+exp2,AC,neural-reg-w2 minus ngram-kn-1,-0.015,-0.088,0.061,0.6834,4.01e-01,20,45
+exp2,AC,neural-reg-w3 minus ngram-kn-1,0.062,-0.027,0.152,0.179,3.64e-01,24,45
+exp2,AC,neural-reg-w4 minus ngram-kn-1,0.089,-0.004,0.183,0.0622,1.34e-01,24,45
+exp2,AC,neural-reg-w6 minus ngram-kn-1,0.036,-0.072,0.141,0.5156,3.76e-01,24,45
+exp2,AC,neural-reg-w8 minus ngram-kn-1,0.054,-0.05,0.156,0.32,2.43e-01,26,45
+exp2,AC,idyom hp unlinked (authors) minus ngram-kn-1,-0.148,-0.363,0.085,0.2062,6.54e-02,18,45
+exp2,NC,ngram-kn-0 minus ngram-kn-1,-0.458,-0.78,-0.13,0.0062,5.11e-03,13,45
+exp2,NC,ngram-kn-1 minus ngram-kn-1,0.0,0.0,0.0,2.0,1.00e+00,0,45
+exp2,NC,ngram-kn-2 minus ngram-kn-1,-0.202,-0.351,-0.036,0.0182,9.01e-04,11,45
+exp2,NC,ngram-kn-3 minus ngram-kn-1,-0.346,-0.545,-0.137,0.0024,2.12e-04,12,45
+exp2,NC,ngram-kn-4 minus ngram-kn-1,-0.453,-0.739,-0.179,0.0006,2.33e-03,13,45
+exp2,NC,ngram-kn-5 minus ngram-kn-1,-0.557,-0.873,-0.256,0.0002,9.43e-04,11,45
+exp2,NC,neural-reg-w1 minus ngram-kn-1,-0.008,-0.023,0.007,0.2626,1.09e-01,16,45
+exp2,NC,neural-reg-w2 minus ngram-kn-1,-0.039,-0.16,0.09,0.533,3.29e-01,19,45
+exp2,NC,neural-reg-w3 minus ngram-kn-1,-0.014,-0.137,0.113,0.8296,7.63e-01,21,45
+exp2,NC,neural-reg-w4 minus ngram-kn-1,-0.071,-0.169,0.041,0.198,5.59e-02,18,45
+exp2,NC,neural-reg-w6 minus ngram-kn-1,-0.111,-0.22,0.004,0.0574,4.75e-02,19,45
+exp2,NC,neural-reg-w8 minus ngram-kn-1,-0.16,-0.283,-0.036,0.0112,8.81e-03,15,45
+exp2,NC,idyom hp unlinked (authors) minus ngram-kn-1,0.545,0.171,1.039,0.0008,1.20e-02,28,45

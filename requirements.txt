@@ -1,0 +1,6 @@
+music21>=9
+numpy
+pandas
+scipy
+matplotlib
+torch

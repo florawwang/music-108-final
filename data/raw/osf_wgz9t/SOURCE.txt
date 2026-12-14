@@ -1,0 +1,2 @@
+Downloaded from https://osf.io/wgz9t/ (Morgan et al. 2019, "Statistical learning and Gestalt-like principles predict melodic expectations", CC-By 4.0).
+Includes the Fogel et al. 2015 and Morgan et al. 2019 responses, the 90 MIDI stems, and the authors' Temperley and IDyOM predictions.

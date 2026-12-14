@@ -1,0 +1,69 @@
+experiment,comparison,diff_bits,ci_low,ci_high,p_bootstrap,wilcoxon_p,stems_favouring_first
+exp1,ngram-kn-1 [interval] minus ngram-kn-1 [pitch],-0.571,-0.751,-0.39,0.0001,1.74e-07,26
+exp1,idyom hp unlinked (authors) minus ngram-kn-1 [interval],0.819,0.531,1.191,0.0001,5.36e-11,76
+exp1,ngram-kn-1 [interval+degree] minus ngram-kn-1 [pitch],-0.231,-0.31,-0.154,0.0001,7.08e-07,26
+exp1,idyom hp unlinked (authors) minus ngram-kn-1 [interval+degree],0.479,0.196,0.864,0.0001,1.25e-04,59
+exp1,ngram-kn-2 [pitch] minus ngram-kn-1 [pitch],-0.153,-0.227,-0.076,0.0001,1.64e-04,28
+exp1,idyom hp unlinked (authors) minus ngram-kn-2 [pitch],0.4,0.109,0.79,0.0012,1.07e-02,53
+exp1,ngram-kn-2 [interval] minus ngram-kn-1 [pitch],-0.516,-0.689,-0.344,0.0001,4.86e-07,25
+exp1,idyom hp unlinked (authors) minus ngram-kn-2 [interval],0.763,0.5,1.128,0.0001,1.40e-12,78
+exp1,ngram-kn-2 [interval+degree] minus ngram-kn-1 [pitch],-0.369,-0.512,-0.229,0.0001,1.60e-06,24
+exp1,idyom hp unlinked (authors) minus ngram-kn-2 [interval+degree],0.617,0.32,1.011,0.0001,6.78e-06,60
+exp1,ngram-kn-3 [pitch] minus ngram-kn-1 [pitch],-0.279,-0.414,-0.146,0.0002,4.78e-05,27
+exp1,idyom hp unlinked (authors) minus ngram-kn-3 [pitch],0.526,0.232,0.92,0.0001,2.53e-04,57
+exp1,ngram-kn-3 [interval] minus ngram-kn-1 [pitch],-0.522,-0.711,-0.337,0.0001,3.67e-06,27
+exp1,idyom hp unlinked (authors) minus ngram-kn-3 [interval],0.77,0.486,1.152,0.0001,1.86e-09,68
+exp1,ngram-kn-3 [interval+degree] minus ngram-kn-1 [pitch],-0.532,-0.725,-0.352,0.0001,5.40e-07,25
+exp1,idyom hp unlinked (authors) minus ngram-kn-3 [interval+degree],0.779,0.48,1.168,0.0001,1.26e-07,66
+exp1,neural-reg-w1 [pitch] minus ngram-kn-1 [pitch],-0.001,-0.019,0.016,0.875,4.78e-01,41
+exp1,idyom hp unlinked (authors) minus neural-reg-w1 [pitch],0.249,-0.033,0.637,0.1058,5.77e-01,48
+exp1,neural-reg-w1 [interval] minus ngram-kn-1 [pitch],-0.521,-0.686,-0.354,0.0001,2.12e-07,25
+exp1,idyom hp unlinked (authors) minus neural-reg-w1 [interval],0.769,0.486,1.145,0.0001,2.02e-10,72
+exp1,neural-reg-w1 [interval+degree] minus ngram-kn-1 [pitch],-0.15,-0.228,-0.072,0.0002,1.62e-04,27
+exp1,idyom hp unlinked (authors) minus neural-reg-w1 [interval+degree],0.397,0.111,0.787,0.0012,1.06e-02,56
+exp1,neural-reg-w4 [pitch] minus ngram-kn-1 [pitch],-0.026,-0.092,0.038,0.4222,2.61e-01,36
+exp1,idyom hp unlinked (authors) minus neural-reg-w4 [pitch],0.274,-0.02,0.666,0.0762,4.20e-01,43
+exp1,neural-reg-w4 [interval] minus ngram-kn-1 [pitch],-0.227,-0.355,-0.101,0.0002,3.24e-04,28
+exp1,idyom hp unlinked (authors) minus neural-reg-w4 [interval],0.475,0.207,0.846,0.0001,1.13e-04,60
+exp1,neural-reg-w4 [interval+degree] minus ngram-kn-1 [pitch],-0.141,-0.224,-0.061,0.0006,2.04e-03,36
+exp1,idyom hp unlinked (authors) minus neural-reg-w4 [interval+degree],0.389,0.104,0.777,0.0012,9.18e-03,57
+exp1,ngram-kn-1 [pitch ⊕ interval] (unlinked mix) minus ngram-kn-1 [pitch],-0.028,-0.101,0.05,0.4582,3.15e-01,42
+exp1,idyom hp unlinked (authors) minus ngram-kn-1 [pitch ⊕ interval] (unlinked mix),0.275,0.001,0.66,0.0486,6.00e-01,47
+exp1,neural-reg-w4 [pitch ⊕ interval] (unlinked mix) minus ngram-kn-1 [pitch],0.016,-0.065,0.098,0.7148,9.73e-01,43
+exp1,idyom hp unlinked (authors) minus neural-reg-w4 [pitch ⊕ interval] (unlinked mix),0.232,-0.039,0.615,0.1284,8.77e-01,43
+exp1,idyom essen linked (authors) minus ngram-kn-1 [pitch],0.108,-0.175,0.5,0.5894,5.37e-02,37
+exp1,idyom hp unlinked (authors) minus idyom essen linked (authors),0.139,0.003,0.279,0.0442,1.04e-01,48
+exp2,ngram-kn-1 [interval] minus ngram-kn-1 [pitch],-0.577,-0.748,-0.403,0.0001,4.01e-08,18
+exp2,idyom hp unlinked (authors) minus ngram-kn-1 [interval],0.763,0.529,1.043,0.0001,1.33e-11,73
+exp2,ngram-kn-1 [interval+degree] minus ngram-kn-1 [pitch],-0.212,-0.309,-0.113,0.0001,5.94e-06,23
+exp2,idyom hp unlinked (authors) minus ngram-kn-1 [interval+degree],0.399,0.167,0.681,0.0004,1.06e-03,59
+exp2,ngram-kn-2 [pitch] minus ngram-kn-1 [pitch],-0.139,-0.23,-0.044,0.0056,3.29e-04,29
+exp2,idyom hp unlinked (authors) minus ngram-kn-2 [pitch],0.325,0.092,0.606,0.005,2.68e-02,55
+exp2,ngram-kn-2 [interval] minus ngram-kn-1 [pitch],-0.502,-0.696,-0.315,0.0001,1.60e-06,28
+exp2,idyom hp unlinked (authors) minus ngram-kn-2 [interval],0.688,0.487,0.946,0.0001,5.72e-12,73
+exp2,ngram-kn-2 [interval+degree] minus ngram-kn-1 [pitch],-0.278,-0.431,-0.119,0.0006,1.84e-05,27
+exp2,idyom hp unlinked (authors) minus ngram-kn-2 [interval+degree],0.465,0.23,0.748,0.0001,1.51e-03,53
+exp2,ngram-kn-3 [pitch] minus ngram-kn-1 [pitch],-0.2,-0.346,-0.046,0.0104,4.54e-04,33
+exp2,idyom hp unlinked (authors) minus ngram-kn-3 [pitch],0.387,0.154,0.669,0.0001,1.79e-02,51
+exp2,ngram-kn-3 [interval] minus ngram-kn-1 [pitch],-0.574,-0.795,-0.359,0.0001,2.20e-06,23
+exp2,idyom hp unlinked (authors) minus ngram-kn-3 [interval],0.76,0.539,1.024,0.0001,1.64e-10,70
+exp2,ngram-kn-3 [interval+degree] minus ngram-kn-1 [pitch],-0.48,-0.678,-0.275,0.0001,3.74e-06,24
+exp2,idyom hp unlinked (authors) minus ngram-kn-3 [interval+degree],0.666,0.404,0.967,0.0001,5.29e-06,60
+exp2,neural-reg-w1 [pitch] minus ngram-kn-1 [pitch],-0.008,-0.028,0.012,0.4298,1.61e-01,36
+exp2,idyom hp unlinked (authors) minus neural-reg-w1 [pitch],0.194,-0.03,0.469,0.1016,6.74e-01,44
+exp2,neural-reg-w1 [interval] minus ngram-kn-1 [pitch],-0.534,-0.692,-0.374,0.0001,3.34e-08,19
+exp2,idyom hp unlinked (authors) minus neural-reg-w1 [interval],0.72,0.49,0.997,0.0001,4.94e-11,74
+exp2,neural-reg-w1 [interval+degree] minus ngram-kn-1 [pitch],-0.133,-0.215,-0.052,0.0032,4.68e-04,30
+exp2,idyom hp unlinked (authors) minus neural-reg-w1 [interval+degree],0.32,0.09,0.609,0.0038,4.62e-02,49
+exp2,neural-reg-w4 [pitch] minus ngram-kn-1 [pitch],0.028,-0.044,0.102,0.452,7.13e-01,42
+exp2,idyom hp unlinked (authors) minus neural-reg-w4 [pitch],0.158,-0.065,0.435,0.2028,8.93e-01,43
+exp2,neural-reg-w4 [interval] minus ngram-kn-1 [pitch],-0.203,-0.345,-0.058,0.0062,1.88e-03,31
+exp2,idyom hp unlinked (authors) minus neural-reg-w4 [interval],0.389,0.179,0.652,0.0001,3.24e-04,59
+exp2,neural-reg-w4 [interval+degree] minus ngram-kn-1 [pitch],-0.084,-0.163,-0.003,0.0406,3.31e-02,34
+exp2,idyom hp unlinked (authors) minus neural-reg-w4 [interval+degree],0.27,0.04,0.551,0.0148,1.15e-01,51
+exp2,ngram-kn-1 [pitch ⊕ interval] (unlinked mix) minus ngram-kn-1 [pitch],-0.033,-0.106,0.046,0.3866,1.10e-01,43
+exp2,idyom hp unlinked (authors) minus ngram-kn-1 [pitch ⊕ interval] (unlinked mix),0.219,0.008,0.49,0.0372,3.79e-01,46
+exp2,neural-reg-w4 [pitch ⊕ interval] (unlinked mix) minus ngram-kn-1 [pitch],0.06,-0.034,0.158,0.211,5.61e-01,43
+exp2,idyom hp unlinked (authors) minus neural-reg-w4 [pitch ⊕ interval] (unlinked mix),0.126,-0.08,0.396,0.2938,4.90e-01,39
+exp2,idyom essen linked (authors) minus ngram-kn-1 [pitch],0.038,-0.169,0.314,0.8148,1.01e-01,43
+exp2,idyom hp unlinked (authors) minus idyom essen linked (authors),0.149,-0.01,0.321,0.0698,2.98e-01,46

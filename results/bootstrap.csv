@@ -1,0 +1,61 @@
+experiment,comparison,diff_bits,ci_low,ci_high,p_bootstrap,wilcoxon_p,stems_favouring_ref,n_stems
+exp1,ngram-kn-1 minus ngram-wb-0,0.514,0.335,0.69,0.0001,4.57e-07,65,90
+exp1,ngram-kn-1 minus ngram-kn-0,0.515,0.336,0.69,0.0001,4.38e-07,65,90
+exp1,ngram-kn-1 minus ngram-wb-1,0.019,0.006,0.033,0.0024,2.24e-03,31,90
+exp1,ngram-kn-1 minus ngram-wb-2,0.337,0.253,0.424,0.0001,7.54e-10,72,90
+exp1,ngram-kn-1 minus ngram-kn-2,0.162,0.083,0.238,0.0001,1.02e-04,61,90
+exp1,ngram-kn-1 minus ngram-wb-3,0.711,0.542,0.881,0.0001,8.02e-11,76,90
+exp1,ngram-kn-1 minus ngram-kn-3,0.296,0.159,0.435,0.0002,3.15e-05,64,90
+exp1,ngram-kn-1 minus ngram-wb-4,1.174,0.939,1.415,0.0001,4.74e-13,78,90
+exp1,ngram-kn-1 minus ngram-kn-4,0.553,0.348,0.769,0.0001,2.79e-06,62,90
+exp1,ngram-kn-1 minus ngram-wb-5,1.494,1.21,1.783,0.0001,7.54e-14,82,90
+exp1,ngram-kn-1 minus ngram-kn-5,0.635,0.422,0.859,0.0001,1.78e-07,66,90
+exp1,ngram-kn-1 minus neural-plain-w1,-0.003,-0.017,0.01,0.6318,8.20e-01,40,90
+exp1,ngram-kn-1 minus neural-reg-w1,0.013,-0.001,0.027,0.0612,2.53e-03,61,90
+exp1,ngram-kn-1 minus neural-plain-w2,0.093,0.013,0.172,0.0226,2.22e-02,55,90
+exp1,ngram-kn-1 minus neural-reg-w2,0.046,-0.016,0.107,0.1498,6.39e-02,52,90
+exp1,ngram-kn-1 minus neural-plain-w3,0.143,0.051,0.238,0.0026,4.42e-03,58,90
+exp1,ngram-kn-1 minus neural-reg-w3,0.04,-0.026,0.107,0.2276,1.12e-01,51,90
+exp1,ngram-kn-1 minus neural-plain-w4,0.099,0.006,0.193,0.0368,6.05e-02,51,90
+exp1,ngram-kn-1 minus neural-reg-w4,0.078,0.011,0.142,0.0212,1.48e-02,56,90
+exp1,ngram-kn-1 minus neural-plain-w5,0.148,0.047,0.252,0.0056,3.79e-03,57,90
+exp1,ngram-kn-1 minus neural-reg-w5,0.115,0.036,0.195,0.0044,5.13e-03,57,90
+exp1,ngram-kn-1 minus neural-plain-w6,0.101,0.0,0.203,0.0488,5.73e-02,52,90
+exp1,ngram-kn-1 minus neural-reg-w6,0.167,0.081,0.254,0.0001,4.27e-04,61,90
+exp1,ngram-kn-1 minus neural-plain-w8,0.183,0.072,0.291,0.0012,3.94e-03,55,90
+exp1,ngram-kn-1 minus neural-reg-w8,0.201,0.109,0.296,0.0001,2.19e-04,59,90
+exp1,ngram-kn-1 minus idyom essen linked (authors),-0.13,-0.521,0.151,0.4898,9.70e-02,52,90
+exp1,ngram-kn-1 minus idyom essen unlinked (authors),-0.174,-0.568,0.12,0.3274,5.45e-01,48,90
+exp1,ngram-kn-1 minus idyom hp linked (authors),-0.149,-0.532,0.123,0.4068,8.99e-02,54,90
+exp1,ngram-kn-1 minus idyom hp unlinked (authors),-0.269,-0.663,0.02,0.077,4.20e-01,42,90
+exp1,ngram-kn-1 minus temperley (authors),0.182,-0.196,0.468,0.2908,4.45e-06,67,90
+exp2,ngram-kn-1 minus ngram-wb-0,0.418,0.226,0.606,0.0001,8.82e-06,68,90
+exp2,ngram-kn-1 minus ngram-kn-0,0.418,0.226,0.606,0.0001,8.82e-06,68,90
+exp2,ngram-kn-1 minus ngram-wb-1,0.003,-0.003,0.01,0.4136,4.38e-07,21,90
+exp2,ngram-kn-1 minus ngram-wb-2,0.272,0.165,0.378,0.0001,9.84e-07,65,90
+exp2,ngram-kn-1 minus ngram-kn-2,0.147,0.051,0.24,0.0034,2.34e-04,61,90
+exp2,ngram-kn-1 minus ngram-wb-3,0.573,0.381,0.767,0.0001,1.38e-08,69,90
+exp2,ngram-kn-1 minus ngram-kn-3,0.215,0.059,0.363,0.006,2.95e-04,57,90
+exp2,ngram-kn-1 minus ngram-wb-4,1.053,0.79,1.322,0.0001,7.40e-11,77,90
+exp2,ngram-kn-1 minus ngram-kn-4,0.496,0.274,0.724,0.0001,3.88e-05,64,90
+exp2,ngram-kn-1 minus ngram-wb-5,1.358,1.047,1.679,0.0001,2.17e-12,79,90
+exp2,ngram-kn-1 minus ngram-kn-5,0.563,0.335,0.794,0.0001,1.34e-06,68,90
+exp2,ngram-kn-1 minus neural-plain-w1,-0.001,-0.014,0.012,0.9224,9.53e-01,39,90
+exp2,ngram-kn-1 minus neural-reg-w1,0.009,-0.0,0.018,0.0596,1.08e-02,58,90
+exp2,ngram-kn-1 minus neural-plain-w2,0.086,-0.005,0.173,0.0626,2.59e-02,54,90
+exp2,ngram-kn-1 minus neural-reg-w2,0.027,-0.047,0.099,0.4526,1.97e-01,51,90
+exp2,ngram-kn-1 minus neural-plain-w3,0.101,0.0,0.204,0.05,1.64e-02,59,90
+exp2,ngram-kn-1 minus neural-reg-w3,-0.024,-0.102,0.054,0.5558,6.54e-01,45,90
+exp2,ngram-kn-1 minus neural-plain-w4,0.053,-0.049,0.151,0.295,1.21e-01,51,90
+exp2,ngram-kn-1 minus neural-reg-w4,-0.009,-0.084,0.063,0.8252,6.95e-01,48,90
+exp2,ngram-kn-1 minus neural-plain-w5,0.07,-0.037,0.17,0.1822,4.20e-02,56,90
+exp2,ngram-kn-1 minus neural-reg-w5,0.008,-0.07,0.085,0.8342,5.50e-01,48,90
+exp2,ngram-kn-1 minus neural-plain-w6,0.029,-0.065,0.123,0.5388,5.03e-01,49,90
+exp2,ngram-kn-1 minus neural-reg-w6,0.037,-0.042,0.117,0.3538,3.77e-01,47,90
+exp2,ngram-kn-1 minus neural-plain-w8,0.085,-0.019,0.188,0.1106,7.11e-02,55,90
+exp2,ngram-kn-1 minus neural-reg-w8,0.053,-0.029,0.138,0.211,2.66e-01,49,90
+exp2,ngram-kn-1 minus idyom essen linked (authors),-0.049,-0.326,0.158,0.7416,1.64e-01,46,90
+exp2,ngram-kn-1 minus idyom essen unlinked (authors),-0.063,-0.332,0.158,0.6522,3.33e-01,53,90
+exp2,ngram-kn-1 minus idyom hp linked (authors),-0.141,-0.41,0.068,0.2346,5.77e-01,49,90
+exp2,ngram-kn-1 minus idyom hp unlinked (authors),-0.198,-0.475,0.027,0.0948,6.08e-01,44,90
+exp2,ngram-kn-1 minus temperley (authors),0.27,-0.007,0.504,0.0554,7.31e-06,71,90

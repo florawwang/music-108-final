@@ -1,0 +1,39 @@
+experiment,model,mean_logp,top1_match,spearman,n_stimuli,oov_frac
+exp1,ngram-kn-1 [pitch],-3.561,0.622,0.525,90,0.019
+exp1,ngram-kn-1 [interval],-4.132,0.211,0.528,90,0.019
+exp1,ngram-kn-1 [interval+degree],-3.792,0.444,0.515,90,0.019
+exp1,ngram-kn-2 [pitch],-3.713,0.467,0.516,90,0.019
+exp1,ngram-kn-2 [interval],-4.077,0.289,0.524,90,0.019
+exp1,ngram-kn-2 [interval+degree],-3.93,0.489,0.511,90,0.019
+exp1,ngram-kn-3 [pitch],-3.84,0.489,0.512,90,0.019
+exp1,ngram-kn-3 [interval],-4.083,0.356,0.515,90,0.019
+exp1,ngram-kn-3 [interval+degree],-4.092,0.478,0.51,90,0.019
+exp1,neural-reg-w1 [pitch],-3.562,0.622,0.527,90,0.019
+exp1,neural-reg-w1 [interval],-4.082,0.2,0.527,90,0.019
+exp1,neural-reg-w1 [interval+degree],-3.711,0.467,0.513,90,0.019
+exp1,neural-reg-w4 [pitch],-3.587,0.611,0.523,90,0.019
+exp1,neural-reg-w4 [interval],-3.788,0.267,0.531,90,0.019
+exp1,neural-reg-w4 [interval+degree],-3.702,0.478,0.518,90,0.019
+exp1,ngram-kn-1 [pitch ⊕ interval] (unlinked mix),-3.589,0.4,0.544,90,0.019
+exp1,neural-reg-w4 [pitch ⊕ interval] (unlinked mix),-3.545,0.511,0.539,90,0.019
+exp1,idyom hp unlinked (authors),-3.314,0.467,0.508,90,0.0
+exp1,idyom essen linked (authors),-3.453,0.5,0.498,90,0.0
+exp2,ngram-kn-1 [pitch],-3.582,0.6,0.55,90,0.015
+exp2,ngram-kn-1 [interval],-4.159,0.156,0.533,90,0.015
+exp2,ngram-kn-1 [interval+degree],-3.794,0.422,0.544,90,0.015
+exp2,ngram-kn-2 [pitch],-3.721,0.422,0.546,90,0.015
+exp2,ngram-kn-2 [interval],-4.084,0.256,0.537,90,0.015
+exp2,ngram-kn-2 [interval+degree],-3.86,0.444,0.548,90,0.015
+exp2,ngram-kn-3 [pitch],-3.782,0.433,0.547,90,0.015
+exp2,ngram-kn-3 [interval],-4.156,0.311,0.524,90,0.015
+exp2,ngram-kn-3 [interval+degree],-4.062,0.478,0.543,90,0.015
+exp2,neural-reg-w1 [pitch],-3.59,0.6,0.55,90,0.015
+exp2,neural-reg-w1 [interval],-4.116,0.122,0.532,90,0.015
+exp2,neural-reg-w1 [interval+degree],-3.715,0.433,0.54,90,0.015
+exp2,neural-reg-w4 [pitch],-3.554,0.578,0.561,90,0.015
+exp2,neural-reg-w4 [interval],-3.785,0.233,0.552,90,0.015
+exp2,neural-reg-w4 [interval+degree],-3.666,0.422,0.554,90,0.015
+exp2,ngram-kn-1 [pitch ⊕ interval] (unlinked mix),-3.615,0.367,0.556,90,0.015
+exp2,neural-reg-w4 [pitch ⊕ interval] (unlinked mix),-3.522,0.478,0.568,90,0.015
+exp2,idyom hp unlinked (authors),-3.396,0.422,0.52,90,0.0
+exp2,idyom essen linked (authors),-3.544,0.478,0.516,90,0.0
